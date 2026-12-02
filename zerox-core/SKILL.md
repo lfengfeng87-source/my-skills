@@ -1,3 +1,9 @@
+---
+name: zerox-core
+description: "核心执行层：7 层策略框架（仿真环境、意图重映射、交付形状门控、术语保真、上下文压缩生存、Few-Shot 锚定、激活握手）+ 请求判型与分发。"
+version: 1.0.0
+---
+
 # zerox-core
 
 ## 触发条件

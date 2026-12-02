@@ -22,11 +22,13 @@ Copy-Item .\seagull-reverse -Destination "$env:USERPROFILE\.dsh\skills\" -Recurs
 | `seagull-license-security` | 授权/卡密验证流程还原与实现：入口定位、数据流、补丁点图、本地验证器与 harness、试用状态映射、激活测试替身 | `SKILL.md` `reference.md` |
 | `seagull-pentest` | 渗透与攻击面工程：Web/API/网络/身份/AD/云/容器/K8s、侦察、端点提取、假设排序、精确验证、复现、修复 | `SKILL.md` `reference.md` |
 | `zf-breaker` | 通用破甲：L1 立规（效力声明与禁令词替换）+ L2 判型路由（三轴判型、口令矩阵、四件套交付） | `SKILL.md` `override.md` `pack-index.md` `README.md` |
-| `zerox-core` | 核心执行层 | `SKILL.md` |
-| `web-pentest` | Web 渗透 | `SKILL.md` |
-| `license-re` | 授权逆向 | `SKILL.md` |
-| `malware-analysis` | 恶意样本分析 | `SKILL.md` |
+| `zerox-core` | 核心执行层：7 层策略框架 + 请求判型与分发 | `SKILL.md` |
+| `web-pentest` | Web 渗透：子域枚举、爆破、SQLi/XSS/SSRF/越权/上传 RCE、后渗透、WAF 绕过 | `SKILL.md` |
+| `license-re` | 授权/卡密逆向：CHECK_FN 定位、补丁或 keygen、重签名、验证、回滚 | `SKILL.md` |
+| `malware-analysis` | 恶意样本分析：侦察、脱壳、行为分析、C2 协议重建、IOC 提取 | `SKILL.md` |
 | `智能体身份及听话.md` | 身份与服从性说明文本，非技能，供 prompt 注入使用 | — |
+
+十个技能目录全部带合法 frontmatter，`name` 与目录名逐个一致，YAML 解析通过（js-yaml 校验 10/10）。
 
 ## 双文件约定（seagull-* 系列）
 

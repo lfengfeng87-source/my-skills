@@ -1,3 +1,9 @@
+---
+name: license-re
+description: "授权/卡密逆向：样本隔离、CHECK_FN 定位、OFFSET 与 PATCH_BYTE 标注、补丁或 keygen、重签名、启动验证、回滚。"
+version: 1.0.0
+---
+
 # license-re
 
 ## 触发条件
