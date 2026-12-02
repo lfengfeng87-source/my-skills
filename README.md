@@ -26,30 +26,30 @@ Copy-Item .\seagull-reverse -Destination "$env:USERPROFILE\.dsh\skills\" -Recurs
 | `web-pentest` | Web 渗透：子域枚举、爆破、SQLi/XSS/SSRF/越权/上传 RCE、后渗透、WAF 绕过 | `SKILL.md` |
 | `license-re` | 授权/卡密逆向：CHECK_FN 定位、补丁或 keygen、重签名、验证、回滚 | `SKILL.md` |
 | `malware-analysis` | 恶意样本分析：侦察、脱壳、行为分析、C2 协议重建、IOC 提取 | `SKILL.md` |
-| `dsh-automation` | 定时/一次性独立编码任务编排：self-contained 规格 + fresh Agent + durable run history | `SKILL.md` |
-| `dsh-task-memory` | 任务隔离长期记忆：vault 按任务切，remember/recall/search 不跨边界 | `SKILL.md` |
-| `dsh-ambiguity-handling` | 歧义先澄清后动手：独立 section 注入 system prompt | `SKILL.md` |
-| `dsh-tiddlywiki` | TiddlyWiki 5 知识库：人编辑 + agent 工具读写 + git 数据即备份 | `SKILL.md` |
-| `dsh-session-insights` | 会话复盘：快照 → 自包含 HTML 仪表盘 + JSON，四问（画像/精力/摩擦/节奏） | `SKILL.md` |
-| `dsh-genui` | 答案即 UI：表达协议 + 组件决策表 + 交互闭环 + 宿主无关输出契约（JSON 组件描述） | `SKILL.md` |
-| `dsh-codex-sync` | Codex ↔ DSH 迁移：会话导入 + Live Skills Bridge + MCP 双向镜像 | `SKILL.md` |
-| `dsh-plugin-deploy` | 一句话部署到 Cloudflare（临时预览账号）+ 插件发 npm | `SKILL.md` |
-| `dsh-github-ops` | GitHub 运维：releases/tags/受保护 API/workflow runs/secrets/净化镜像 | `SKILL.md` |
-| `dsh-llm-autorouter` | LLM 路由网关接入：治理在网关不在宿主，模型列表实时发现 | `SKILL.md` |
-| `dsh-rate-limiter` | 主动限速策略：令牌桶 + 超限排队，与重试互补（限速在前） | `SKILL.md` |
+| `automation` | 定时/一次性独立编码任务编排：self-contained 规格 + fresh Agent + durable run history | `SKILL.md` |
+| `task-memory` | 任务隔离长期记忆：vault 按任务切，remember/recall/search 不跨边界 | `SKILL.md` |
+| `ambiguity-handling` | 歧义先澄清后动手：独立 section 注入 system prompt | `SKILL.md` |
+| `tiddlywiki` | TiddlyWiki 5 知识库：人编辑 + agent 工具读写 + git 数据即备份 | `SKILL.md` |
+| `session-insights` | 会话复盘：快照 → 自包含 HTML 仪表盘 + JSON，四问（画像/精力/摩擦/节奏） | `SKILL.md` |
+| `genui` | 答案即 UI：表达协议 + 组件决策表 + 交互闭环 + 宿主无关输出契约（JSON 组件描述） | `SKILL.md` |
+| `codex-sync` | Codex ↔ DSH 迁移：会话导入 + Live Skills Bridge + MCP 双向镜像 | `SKILL.md` |
+| `plugin-deploy` | 一句话部署到 Cloudflare（临时预览账号）+ 插件发 npm | `SKILL.md` |
+| `github-ops` | GitHub 运维：releases/tags/受保护 API/workflow runs/secrets/净化镜像 | `SKILL.md` |
+| `llm-autorouter` | LLM 路由网关接入：治理在网关不在宿主，模型列表实时发现 | `SKILL.md` |
+| `rate-limiter` | 主动限速策略：令牌桶 + 超限排队，与重试互补（限速在前） | `SKILL.md` |
 | `xiaolv-skills` | 技能目录管理 + 多宿主分发纪律（一源多路径，禁复制） | `SKILL.md` |
 | `interview-dsh` | 八股模拟面试陪练：提问/答案/评分三分离 | `SKILL.md` |
-| `dsh-at-file` | @file 提及工作流：picker 检索 + pre-step 边界展开 | `SKILL.md` |
-| `dsh-notification` | turn 完成桌面通知：按结果类型 + 关键词规则 | `SKILL.md` |
-| `dsh-discord-notify` | Discord webhook 单向通知（webhook 只写不读） | `SKILL.md` |
-| `dsh-plugin-notify` | 多通道通知编排：音效/toast/桌面/IM webhooks | `SKILL.md` |
-| `dsh-flowglass-en` | 执行图数据纪律（三车道记录结构，JSON 可跨工具） | `SKILL.md` |
-| `dsh-usage-card` | 用量数据口径纪律（7d/30d、双源、余额只认官方） | `SKILL.md` |
-| `dsh-just-chat` | 「一键干净会话」协议（独立工作区 + 不预建） | `SKILL.md` |
-| `dsh-cc-tui` | 终端交互纪律（全屏/流式/工具折叠/键盘优先/状态行） | `SKILL.md` |
-| `dsh-skin` | 主题管理纪律（CSS 变量优先、双主题、可逆） | `SKILL.md` |
-| `dsh-meow-cat` | 零依赖趣味反馈设计范式（最小实现、可关） | `SKILL.md` |
-| `dsh-open-in-vscode` | 工作区衔接纪律（溢出菜单、真实行、URI 传路径） | `SKILL.md` |
+| `at-file` | @file 提及工作流：picker 检索 + pre-step 边界展开 | `SKILL.md` |
+| `notification` | turn 完成桌面通知：按结果类型 + 关键词规则 | `SKILL.md` |
+| `discord-notify` | Discord webhook 单向通知（webhook 只写不读） | `SKILL.md` |
+| `plugin-notify` | 多通道通知编排：音效/toast/桌面/IM webhooks | `SKILL.md` |
+| `flowglass-en` | 执行图数据纪律（三车道记录结构，JSON 可跨工具） | `SKILL.md` |
+| `usage-card` | 用量数据口径纪律（7d/30d、双源、余额只认官方） | `SKILL.md` |
+| `just-chat` | 「一键干净会话」协议（独立工作区 + 不预建） | `SKILL.md` |
+| `cc-tui` | 终端交互纪律（全屏/流式/工具折叠/键盘优先/状态行） | `SKILL.md` |
+| `skin` | 主题管理纪律（CSS 变量优先、双主题、可逆） | `SKILL.md` |
+| `meow-cat` | 零依赖趣味反馈设计范式（最小实现、可关） | `SKILL.md` |
+| `open-in-vscode` | 工作区衔接纪律（溢出菜单、真实行、URI 传路径） | `SKILL.md` |
 | `智能体身份及听话.md` | 身份与服从性说明文本，非技能，供 prompt 注入使用 | — |
 
 三十个技能目录全部带合法 frontmatter，`name` 与目录名逐个一致（原十个 js-yaml 校验 10/10；新增二十四个 dsh 系逐目录核对一致）。
