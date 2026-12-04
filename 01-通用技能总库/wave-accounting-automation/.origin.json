@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Wave Accounting Automation",
+  "target": "wave-accounting-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__wave-accounting-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__wave-accounting-automation",
+  "hash": "40fe5f1d2cf7b8f7a81b41a06985cd8e997b742fed61c58f47e5adbc84e4e000",
+  "ingestedAt": "2026-12-03T12:55:31.375Z"
+}

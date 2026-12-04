@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Lemlist Automation",
+  "target": "lemlist-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__lemlist-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__lemlist-automation",
+  "hash": "2b718c0cb89dc6a02706caa5dda153e25f92f4b908c89085e03fb79c0bdd3d84",
+  "ingestedAt": "2026-12-03T12:55:31.139Z"
+}

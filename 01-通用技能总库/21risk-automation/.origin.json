@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "-21risk-automation",
+  "target": "21risk-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__-21risk-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__-21risk-automation",
+  "hash": "2eb70363a254b6241537b506ad34811a2aea2cb2daf0d861dca57557b240d93f",
+  "ingestedAt": "2026-12-03T12:55:30.660Z"
+}

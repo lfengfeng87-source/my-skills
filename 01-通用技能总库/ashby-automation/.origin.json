@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Ashby Automation",
+  "target": "ashby-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ashby-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ashby-automation",
+  "hash": "d986bc862aeddf1c29ef709d0da3e14942eb3d78f71750408f69d070cbafeae8",
+  "ingestedAt": "2026-12-03T12:55:30.863Z"
+}

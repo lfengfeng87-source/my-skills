@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Workday Automation",
+  "target": "workday-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__workday-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__workday-automation",
+  "hash": "3dfee730e6b3efa12d03ba272ccb19371f84208e13ae7e3bf196c226e5514994",
+  "ingestedAt": "2026-12-03T12:55:31.384Z"
+}

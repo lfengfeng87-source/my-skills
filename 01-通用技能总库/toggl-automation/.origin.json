@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Toggl Automation",
+  "target": "toggl-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__toggl-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__toggl-automation",
+  "hash": "531cac59c7f6b919fd46be47bd412f1b44a0857b676156ace0f099f27fb6e0c1",
+  "ingestedAt": "2026-12-03T12:55:31.349Z"
+}

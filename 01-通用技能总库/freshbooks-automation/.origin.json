@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "FreshBooks Automation",
+  "target": "freshbooks-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__freshbooks-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__freshbooks-automation",
+  "hash": "ee91dffb47d35e25b4495fde7ab8f49ae3741ae667b52604ff905d17e924632a",
+  "ingestedAt": "2026-12-03T12:55:31.050Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Hunter Automation",
+  "target": "hunter-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__hunter-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__hunter-automation",
+  "hash": "7a5f372ed686bf22d46d639e652f2e5d0cc0aa795c097b15bc08c10035368a27",
+  "ingestedAt": "2026-12-03T12:55:31.100Z"
+}

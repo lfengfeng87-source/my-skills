@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Harvest Automation",
+  "target": "harvest-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__harvest-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__harvest-automation",
+  "hash": "72879fd795a88f5d3edfa7576659a552d9b5f955ecbba1192310a1b28c208e7e",
+  "ingestedAt": "2026-12-03T12:55:31.088Z"
+}

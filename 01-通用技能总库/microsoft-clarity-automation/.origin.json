@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Microsoft Clarity Automation",
+  "target": "microsoft-clarity-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__microsoft-clarity-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__microsoft-clarity-automation",
+  "hash": "1b9fad53663cb101ff111a5daccab1c73f86b88cf4c823a023e4fe7addbe6c4d",
+  "ingestedAt": "2026-12-03T12:55:31.170Z"
+}

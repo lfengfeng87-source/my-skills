@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Neon Automation",
+  "target": "neon-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__neon-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__neon-automation",
+  "hash": "cde97c54ac98430c5cf66b01f959189544ca88afcaa83cd0a56879ade1108c7d",
+  "ingestedAt": "2026-12-03T12:55:31.187Z"
+}

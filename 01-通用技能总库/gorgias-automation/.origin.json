@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Gorgias Automation",
+  "target": "gorgias-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__gorgias-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__gorgias-automation",
+  "hash": "c79eb4612556874d49d7842cde45451d9c72c9aa4de7532bacd4e7dd8ef291ad",
+  "ingestedAt": "2026-12-03T12:55:31.081Z"
+}

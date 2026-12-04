@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Contentful Automation",
+  "target": "contentful-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__contentful-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__contentful-automation",
+  "hash": "99cfb4ff7745fa58dadec355ae8a4a7ed9bd566d98842031c0c94defb037c54a",
+  "ingestedAt": "2026-12-03T12:55:30.957Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Snowflake Automation",
+  "target": "snowflake-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__snowflake-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__snowflake-automation",
+  "hash": "fbc33d3caf4f7b195432825404e080432a7b6a304a7f32d2ad89036848a191dd",
+  "ingestedAt": "2026-12-03T12:55:31.312Z"
+}

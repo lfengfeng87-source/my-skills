@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Jotform Automation",
+  "target": "jotform-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__jotform-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__jotform-automation",
+  "hash": "a7dc9ab51f1348ff1993db3658ece7f1d90515f63f2d6a305972d0b14da98e8e",
+  "ingestedAt": "2026-12-03T12:55:31.121Z"
+}

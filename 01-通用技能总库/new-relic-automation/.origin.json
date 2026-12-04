@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "New Relic Automation",
+  "target": "new-relic-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__new-relic-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__new-relic-automation",
+  "hash": "275ece1349234bd0a9a613f5747e6bab274b94fa5bf00d96ed66955998ea2d47",
+  "ingestedAt": "2026-12-03T12:55:31.190Z"
+}

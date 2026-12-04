@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "SurveyMonkey Automation",
+  "target": "surveymonkey-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__survey-monkey-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__survey-monkey-automation",
+  "hash": "7442246b463b502da84b1c0492f5ac7b476cea1687eb86b6998eac7174b9f9c5",
+  "ingestedAt": "2026-12-03T12:55:31.326Z"
+}

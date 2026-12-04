@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Uploadcare Automation",
+  "target": "uploadcare-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__uploadcare-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__uploadcare-automation",
+  "hash": "04631792330978bda3e603a7ab3cc385dc2e469c56cccac8d37a3a2c58c02206",
+  "ingestedAt": "2026-12-03T12:55:31.363Z"
+}

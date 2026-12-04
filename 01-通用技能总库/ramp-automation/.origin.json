@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Ramp Automation",
+  "target": "ramp-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ramp-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ramp-automation",
+  "hash": "4bc4b8fc903406be44e95bc2713e78d83a816350ff299f2df9020c4173a62eeb",
+  "ingestedAt": "2026-12-03T12:55:31.250Z"
+}

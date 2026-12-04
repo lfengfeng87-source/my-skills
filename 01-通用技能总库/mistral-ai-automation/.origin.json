@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Mistral AI Automation",
+  "target": "mistral-ai-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__mistral-ai-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__mistral-ai-automation",
+  "hash": "db4fd6f8c10bdd4505913c515a331ddf78dbb66591577213bb707bd0041e76b1",
+  "ingestedAt": "2026-12-03T12:55:31.173Z"
+}

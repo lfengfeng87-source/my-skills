@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Gong Automation",
+  "target": "gong-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__gong-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__gong-automation",
+  "hash": "afc0a230e5ba216bf5e04e58e01b4ca8d027befc53e57a6ab3682b14d1f61997",
+  "ingestedAt": "2026-12-03T12:55:31.067Z"
+}

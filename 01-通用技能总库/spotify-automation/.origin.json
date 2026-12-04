@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Spotify Automation",
+  "target": "spotify-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__spotify-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__spotify-automation",
+  "hash": "95383ebdcc686cda02956e6c6da06f57f04f606cf1170f8a85773b3ec1eb2c1d",
+  "ingestedAt": "2026-12-03T12:55:31.315Z"
+}

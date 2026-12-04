@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Omnisend Automation",
+  "target": "omnisend-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__omnisend-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__omnisend-automation",
+  "hash": "b90f3c8393a9bc865f951d802a4998f87c432ae01f93fc9bf6a4dbbff4274691",
+  "ingestedAt": "2026-12-03T12:55:31.197Z"
+}

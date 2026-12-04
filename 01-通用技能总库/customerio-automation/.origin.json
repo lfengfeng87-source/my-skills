@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Customer.io Automation",
+  "target": "customerio-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__customerio-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__customerio-automation",
+  "hash": "4792e0ac923cacb9b5c44e6a6ea073393ab15da0487375fb8c0c9ba0ddfac1f7",
+  "ingestedAt": "2026-12-03T12:55:30.968Z"
+}

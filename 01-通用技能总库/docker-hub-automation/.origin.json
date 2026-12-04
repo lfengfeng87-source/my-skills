@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Docker Hub Automation",
+  "target": "docker-hub-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__docker-hub-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__docker-hub-automation",
+  "hash": "1742d8e38e9c3921dcf75c630dd35e9fe81654ba2e0a8d0cbcb2f872b53fe760",
+  "ingestedAt": "2026-12-03T12:55:30.985Z"
+}

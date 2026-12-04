@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Eventbrite Automation",
+  "target": "eventbrite-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__eventbrite-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__eventbrite-automation",
+  "hash": "1eebe3ae813895a500f0f65b79e323c0052b87deecfadf5107ba51ccb7e648a5",
+  "ingestedAt": "2026-12-03T12:55:31.019Z"
+}

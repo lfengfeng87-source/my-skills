@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Zoho Books Automation",
+  "target": "zoho-books-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__zoho-books-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__zoho-books-automation",
+  "hash": "22736b3fd93ff372dcb84d192a022c523679c10257c26782b0303bf332407cb8",
+  "ingestedAt": "2026-12-03T12:55:31.395Z"
+}

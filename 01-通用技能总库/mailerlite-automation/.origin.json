@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "MailerLite Automation",
+  "target": "mailerlite-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__mailerlite-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__mailerlite-automation",
+  "hash": "9d3bf365cbd10e646998e2384c09221aebac048a39d19a57d57c5b064325dece",
+  "ingestedAt": "2026-12-03T12:55:31.154Z"
+}

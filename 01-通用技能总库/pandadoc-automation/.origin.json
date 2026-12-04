@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "PandaDoc Automation",
+  "target": "pandadoc-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__pandadoc-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__pandadoc-automation",
+  "hash": "52185d8ffdef6ce1a836fd9c4994a0d0e6e2f715c8b32b731c33381e270ab6a9",
+  "ingestedAt": "2026-12-03T12:55:31.207Z"
+}

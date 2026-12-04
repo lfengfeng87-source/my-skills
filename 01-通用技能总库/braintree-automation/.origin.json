@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Braintree Automation",
+  "target": "braintree-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__braintree-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__braintree-automation",
+  "hash": "daaec85e541b52e9054ae9272742c9ff2e9b965c4c8b4614057e0fd61df174d4",
+  "ingestedAt": "2026-12-03T12:55:30.899Z"
+}

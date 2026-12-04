@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Xero Automation",
+  "target": "xero-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__xero-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__xero-automation",
+  "hash": "39a3b9e4e17891387e983a43cdaf49fdc698418d1ba1ab2129a8204e199463fc",
+  "ingestedAt": "2026-12-03T12:55:31.387Z"
+}

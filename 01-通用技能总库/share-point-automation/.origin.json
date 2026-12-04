@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "share_point-automation",
+  "target": "share-point-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__share_point-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__share_point-automation",
+  "hash": "f5a8aa61f59f18c9b5f26e13043caf605cebacac2abd8f5bb0c511631c1266b6",
+  "ingestedAt": "2026-12-03T12:55:31.294Z"
+}

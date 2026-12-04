@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "SharePoint Automation",
+  "target": "sharepoint-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__share-point-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__share-point-automation",
+  "hash": "237d82f489a0d9cdee746696408040088c70b4c5201ffc47bc90281f58a0132c",
+  "ingestedAt": "2026-12-03T12:55:31.293Z"
+}

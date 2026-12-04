@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Attio Automation",
+  "target": "attio-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__attio-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__attio-automation",
+  "hash": "c5353be51750adfa6632bf1056a27db2ab3287b181a6673b8d5ccd7beedead99",
+  "ingestedAt": "2026-12-03T12:55:30.867Z"
+}

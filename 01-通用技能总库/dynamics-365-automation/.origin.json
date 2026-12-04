@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Dynamics 365 Automation",
+  "target": "dynamics-365-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__dynamics365-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__dynamics365-automation",
+  "hash": "6e58d91744d8702e1db949ed276127b910a575aa5d290017146a2abc1a42ef0d",
+  "ingestedAt": "2026-12-03T12:55:31.005Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Shortcut Automation",
+  "target": "shortcut-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__shortcut-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__shortcut-automation",
+  "hash": "b55e8eab7edc38e43fc90c87a130453d11f12eca5ee81f62ecb0f3597c53a7ab",
+  "ingestedAt": "2026-12-03T12:55:31.296Z"
+}

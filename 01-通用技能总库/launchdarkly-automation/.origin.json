@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "LaunchDarkly Automation",
+  "target": "launchdarkly-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__launch-darkly-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__launch-darkly-automation",
+  "hash": "cf0709b8d62a11c217063ea4d74b807c344b1903a73ef3a5305a5b3241d6f11f",
+  "ingestedAt": "2026-12-03T12:55:31.135Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Ahrefs Automation",
+  "target": "ahrefs-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ahrefs-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ahrefs-automation",
+  "hash": "7e4f9dbd610f592c7a589d2a1c5faae9471514845572de07479a1f736c0c4e2e",
+  "ingestedAt": "2026-12-03T12:55:30.677Z"
+}

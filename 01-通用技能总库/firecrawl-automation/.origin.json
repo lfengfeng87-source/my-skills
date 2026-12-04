@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Firecrawl Automation",
+  "target": "firecrawl-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__firecrawl-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__firecrawl-automation",
+  "hash": "4478b0e96ff7761beb86700f9cd5b4bf2c069be3a87d2c60dcc07e9d8387b4c7",
+  "ingestedAt": "2026-12-03T12:55:31.037Z"
+}

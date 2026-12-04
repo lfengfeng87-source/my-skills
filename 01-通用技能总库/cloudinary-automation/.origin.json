@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Cloudinary Automation",
+  "target": "cloudinary-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__cloudinary-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__cloudinary-automation",
+  "hash": "15f5d0d2a71d280893f514d36910d52aa7142c949b576f11e133f5bc6b51e4c2",
+  "ingestedAt": "2026-12-03T12:55:30.944Z"
+}

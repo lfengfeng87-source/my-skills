@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Prismic Automation",
+  "target": "prismic-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__prismic-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__prismic-automation",
+  "hash": "2609d27ef45c2e6ce24a0fd318de4b8364f93f3e3fd6d768b1b020f19b5ff89e",
+  "ingestedAt": "2026-12-03T12:55:31.238Z"
+}

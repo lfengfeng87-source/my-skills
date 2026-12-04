@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Instantly Automation",
+  "target": "instantly-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__instantly-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__instantly-automation",
+  "hash": "38df2c30ac32fa06334bdd0bf6ccdf75cd995398c76473d6e460bebcfbab8a9d",
+  "ingestedAt": "2026-12-03T12:55:31.112Z"
+}

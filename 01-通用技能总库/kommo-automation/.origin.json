@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Kommo Automation",
+  "target": "kommo-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__kommo-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__kommo-automation",
+  "hash": "b16a7548487866ef17106988e727af2089af98d1d4aec31f0c75914e45bf10f5",
+  "ingestedAt": "2026-12-03T12:55:31.129Z"
+}

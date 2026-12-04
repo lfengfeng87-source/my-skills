@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Zoho Desk Automation",
+  "target": "zoho-desk-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__zoho-desk-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__zoho-desk-automation",
+  "hash": "ef410c6016d21cd147639a6b9ce142bf6dccf2520c2b05e9380d1084cbbd2e46",
+  "ingestedAt": "2026-12-03T12:55:31.396Z"
+}

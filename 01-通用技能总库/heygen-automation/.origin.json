@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "HeyGen Automation",
+  "target": "heygen-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__heygen-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__heygen-automation",
+  "hash": "ad05263b3986207d731ae69620c83d701a016a1290dd9f1de160fbc537b58e45",
+  "ingestedAt": "2026-12-03T12:55:31.092Z"
+}

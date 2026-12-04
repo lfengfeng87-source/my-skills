@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "ElevenLabs Automation",
+  "target": "elevenlabs-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__elevenlabs-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__elevenlabs-automation",
+  "hash": "79b835804034be5ec63d4f832581d0caabce2f40eeb597550eaaf970c89ca56b",
+  "ingestedAt": "2026-12-03T12:55:31.007Z"
+}

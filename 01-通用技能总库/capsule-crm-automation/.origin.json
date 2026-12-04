@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Capsule CRM Automation",
+  "target": "capsule-crm-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__capsule-crm-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__capsule-crm-automation",
+  "hash": "820091c495f8c8efae1317214cdfbe237348c3b236c8a8d0a3bf107f16641366",
+  "ingestedAt": "2026-12-03T12:55:30.926Z"
+}

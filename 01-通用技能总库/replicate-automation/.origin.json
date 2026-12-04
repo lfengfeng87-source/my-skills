@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Replicate Automation",
+  "target": "replicate-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__replicate-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__replicate-automation",
+  "hash": "1f7aecdfd9d7269900fa010b9b3611aa716fdb58cf1833421796dae4b49ea4b5",
+  "ingestedAt": "2026-12-03T12:55:31.258Z"
+}

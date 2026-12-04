@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "SEMrush Automation",
+  "target": "semrush-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__semrush-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__semrush-automation",
+  "hash": "44a30ca8a5c9487c1dae7d9764e530caf915203942c9bf23961e0888dea2438a",
+  "ingestedAt": "2026-12-03T12:55:31.284Z"
+}

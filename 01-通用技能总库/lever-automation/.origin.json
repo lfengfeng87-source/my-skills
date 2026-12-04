@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Lever Automation",
+  "target": "lever-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__lever-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__lever-automation",
+  "hash": "8f1af5dbaefca3454e382cfd2de2a83ea66e46c534d81284030d86ae2d7bb3bc",
+  "ingestedAt": "2026-12-03T12:55:31.141Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Webex Automation",
+  "target": "webex-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__webex-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__webex-automation",
+  "hash": "96275e3aadb74224b61e865a17c7848b3c8af1be99f92103a75cb68b69a71d55",
+  "ingestedAt": "2026-12-03T12:55:31.377Z"
+}

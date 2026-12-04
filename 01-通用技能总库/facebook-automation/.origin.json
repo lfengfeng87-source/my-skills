@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Facebook Automation",
+  "target": "facebook-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__facebook-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__facebook-automation",
+  "hash": "7c749b979466b76ff1c79aee84c965f19e508bbe57e750648ca8cc7289fc2a37",
+  "ingestedAt": "2026-12-03T12:55:31.026Z"
+}

@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Apollo Automation",
+  "target": "apollo-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__apollo-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__apollo-automation",
+  "hash": "74a6232e4b997170c44b8479e039d8e91fb77bdb7838692b5cdebc22c5caa6eb",
+  "ingestedAt": "2026-12-03T12:55:30.848Z"
+}

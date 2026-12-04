@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Lemon Squeezy Automation",
+  "target": "lemon-squeezy-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__lemon-squeezy-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__lemon-squeezy-automation",
+  "hash": "312bb9ea1bd7fbb5ee085497a4ec497f5a95e8dfb3c68847f4d517cf20a17b8e",
+  "ingestedAt": "2026-12-03T12:55:31.140Z"
+}

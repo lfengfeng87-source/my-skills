@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Gumroad Automation",
+  "target": "gumroad-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__gumroad-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__gumroad-automation",
+  "hash": "67bc34b3fcf41dd8f7489bc15c8dfcd4626062bcbc31cf9300e619359379732c",
+  "ingestedAt": "2026-12-03T12:55:31.086Z"
+}

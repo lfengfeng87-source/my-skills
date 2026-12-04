@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Self-Improving + Proactive Agent",
+  "target": "self-improving-proactive-agent",
+  "source": "trae-cn",
+  "sourceName": "Trae CN",
+  "srcFile": "C:\\Users\\Administrator\\.trae-cn\\skills\\自我提升+主动代理\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.trae-cn\\skills\\自我提升+主动代理",
+  "hash": "11109b39d0f7fe7b98a9277609cb79c7ca67c86be1f98d13455d4da35c7047b0",
+  "ingestedAt": "2026-12-03T12:55:30.239Z"
+}

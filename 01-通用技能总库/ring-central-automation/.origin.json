@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "ring_central-automation",
+  "target": "ring-central-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ring_central-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__ring_central-automation",
+  "hash": "cd1785948e43e13173df49190d9041978269d42ea78d447f0d2bb03905b2eafe",
+  "ingestedAt": "2026-12-03T12:55:31.266Z"
+}

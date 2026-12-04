@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "-2chat-automation",
+  "target": "2chat-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__-2chat-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__-2chat-automation",
+  "hash": "fdcfacafa91b08331476dfdc69fb8278a81d21dd4145c7b6031aa6de4b74014f",
+  "ingestedAt": "2026-12-03T12:55:30.661Z"
+}

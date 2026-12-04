@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "Coinbase Automation",
+  "target": "coinbase-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__coinbase-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__coinbase-automation",
+  "hash": "275b08112aef1f49f32f2513c463133c0ed33614ea5684e83f6d84a22abfc07c",
+  "ingestedAt": "2026-12-03T12:55:30.948Z"
+}

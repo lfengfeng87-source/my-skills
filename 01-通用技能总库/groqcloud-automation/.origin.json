@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "GroqCloud Automation",
+  "target": "groqcloud-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__groqcloud-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__groqcloud-automation",
+  "hash": "9e9ad68a628bfd09bb18d073fc71de3c493c16b4a23ed68b30e3b8a868c7ba2b",
+  "ingestedAt": "2026-12-03T12:55:31.085Z"
+}

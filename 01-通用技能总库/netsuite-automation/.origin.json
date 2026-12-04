@@ -1,0 +1,12 @@
+{
+  "tool": "dsh-ai-inventory",
+  "version": "0.1.0",
+  "name": "NetSuite Automation",
+  "target": "netsuite-automation",
+  "source": "workbuddy",
+  "sourceName": "WorkBuddy",
+  "srcFile": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__netsuite-automation\\SKILL.md",
+  "srcDir": "C:\\Users\\Administrator\\.workbuddy\\skills\\ComposioHQ_awesome-claude-skills__netsuite-automation",
+  "hash": "dc14aad144aa98f3ac2cc50db3ab567db69a5fde078cb6c2d02b0d47cf27c166",
+  "ingestedAt": "2026-12-03T12:55:31.188Z"
+}
