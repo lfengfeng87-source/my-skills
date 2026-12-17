@@ -9,7 +9,7 @@
 把本目录下所有技能目录复制到宿主技能目录即可（示例为 DSH 的 `~/.dsh/skills/`，其他宿主替换为目标路径）：
 
 ```text
-Copy-Item ".\00-00-通用技能总库\*" -Destination "$env:USERPROFILE\.dsh\skills\" -Recurse -Force
+Copy-Item ".\通用技能总库\*" -Destination "$env:USERPROFILE\.dsh\skills\" -Recurse -Force
 ```
 
 ## 核心逆向 / 破解 / 破甲（61）
