@@ -1,6 +1,6 @@
 ---
 name: client-license-validation-bypass
-description: >-
+description: 桌面/原生客户端许可校验与激活/卡密绕过实战手册：覆盖原生 PE、.NET/Mono、Electron/Node、JVM、Python/Go/Rust 冻结等多运行时，以及离线许可文件、在线激活、卡密/订阅/试用、Token/JWT、硬件绑定等校验模型的定位与绕过流程。
 ---
 # SKILL: Client License / Activation / Card-Key Validation — Expert Attack Playbook
 

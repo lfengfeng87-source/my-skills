@@ -1,6 +1,6 @@
 ---
 name: asm-analysis
-description: >
+description: 汇编分析优化技能：面向二进制反汇编的完整工作流，覆盖架构确认、调试环境探测、加壳/混淆检测（UPX/OLLVM/VMProtect）、算法特征识别、编译信息提取、数据结构恢复、逐块指令注释与伪代码生成、协议分析与综合报告。
 ---
 # 汇编分析优化技能 (asm-analysis)
 

@@ -1,6 +1,6 @@
 ---
 name: sarif-parsing
-description: >-
+description: SARIF 静态分析结果解析技能：读取、聚合、去重、过滤来自 CodeQL/Semgrep 等工具的 SARIF 2.1.0 报告，提取漏洞并转换为其他格式或接入 CI/CD。
 ---
 # SARIF Parsing Best Practices
 

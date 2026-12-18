@@ -1,6 +1,6 @@
 ---
 name: yara-rule-authoring
-description: >
+description: YARA-X 规则编写技能：编写高性能恶意软件检测规则，涵盖 atom 选择、规则质量审查、误报验证、性能优化、旧版 YARA 迁移及 crx/dex 模块分析。
 ---
 # YARA-X Rule Authoring
 

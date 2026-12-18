@@ -1,6 +1,6 @@
 ---
 name: semgrep
-description: >-
+description: Semgrep 安全扫描技能：自动语言检测、并行执行与 SARIF 合并输出，集成 Trail of Bits/0xdea/Decurity 等第三方规则集，支持 Semgrep Pro 跨文件污点分析，用于代码库安全审计与漏洞发现。
 ---
 # Semgrep Security Scan
 

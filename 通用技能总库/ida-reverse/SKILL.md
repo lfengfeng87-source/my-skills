@@ -1,6 +1,6 @@
 ---
 name: ida-reverse
-description: |
+description: IDA Pro 逆向分析技能：以 headless IDALib（idapro_* MCP 通道）为主、IDA GUI MCP 与 IDA-NO-MCP 批量导出为辅，完成样本打开、自动分析、Hex-Rays 反编译、函数/实体批量查询与逆向分析。
 ---
 # IDA Pro 逆向分析技能
 

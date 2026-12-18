@@ -1,6 +1,6 @@
 ---
 name: codeql
-description: >-
+description: CodeQL 代码安全分析技能：数据库构建与质量校验、数据扩展、查询套件（.qls）生成与扫描，覆盖 Python/JS/TS/Go/Java/Kotlin/C/C++/C#/Ruby/Swift 的静态漏洞挖掘。
 ---
 # CodeQL Analysis
 
